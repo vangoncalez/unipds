@@ -1,0 +1,29 @@
+# Dependências (em qualquer subpasta, ex: exemplo-00/node_modules)
+node_modules/
+
+# Variáveis de ambiente / segredos
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# Builds e cache
+dist/
+build/
+coverage/
+.cache/
+
+# Modelos / dados gerados no treino (descomente se não quiser versionar)
+# models/
+# *.h5
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea/
+*.swp
